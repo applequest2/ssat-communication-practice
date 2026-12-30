@@ -6,15 +6,18 @@ Interactive Middle Level SSAT reading comprehension, verbal reasoning, and visua
 - **Visual Printable Study Guide:** https://ssat-communication-practice.vercel.app/study-guide.html
 - **Instant Offline Download:** [Download ZIP](https://github.com/applequest2/ssat-communication-practice/archive/refs/heads/main.zip) → unzip → open `index.html`.
 
-## What's Inside (v4.0 — Calm Parchment UI + Visual & Multi-Step Mastery)
+## What's Inside (v5.0 — Write & Coach AI Evaluation + Warm Parchment UI)
 - **200 authentic 5-choice (A–E) SSAT questions** organized by **Chapter & Subchapter** (7 subchapters in Ch. 01 + 9 subchapters in Ch. 02), independently balanced at exact 20 each of A–E per chapter.
-- **247 interactive follow-up steps across 200 questions** (including **47 multi-step Mastery Ladders** with non-blocking Step 1 → Step 2 pills across **both** Chapter 01 and Chapter 02!):
-  - **🎨 18 Theme-Aware Visual Communication Diagrams** embedded directly inside **78 follow-up steps**, every **Visual Concept Guide** card, and the printable **Visual Study Guide** (*Communication Loop, 4 Levels, 6 Principles, Bias Glasses, Maslow's Pyramid, Ego Involvement Window, 5 Audience Roles, Golden vs. Platinum Rule, 80:20 Rule, 8 Steps of a Speech, 3-Second Slide Makeover, Chart Picker, Confidence Curve, Two Pillars of Delivery, Mystery vs. News Story, Active vs. Passive Surgery, Written Channel Matrix, and Formal Report Anatomy*).
-  - **✍️ 27 Draft & Compare Studios** — write your own message, thesis, active-voice rewrite, or subject line first, compare against Weak vs. Strong expert models + 3-point self-check rubric (auto-saved to the **Phrase & Draft Notebook**!).
-  - **🗂️ 14 Quick Triage Sorts** — classify 4 real-life mini-cases into communication frameworks with per-case explanations.
-  - **🎭 9 Real-Life Comm Simulators** — pick your response in a realistic situation, see *How They Decoded It* + *Coach's Breakdown*, and click *Try Another Move ↺* to explore cause and effect.
-  - **🧱 8 Sequence Builders** — assemble core processes step-by-step from memory (visual hint stays collapsed until you check!).
-  - **⚖️ 15 Phrase Makeovers, 🧩 9 Approach Builders & 🎙️ 11 Say-It-Aloud Coach Drills** — editing judgment, 2-step strategy plans, and 15-second spoken rehearsals.
-  - **⚡ 154 Quick Retrieval Checks** (*Transfer*, *Use the Word*, *Spot the Trap*, *Why?*, *Predict*) + automatic **Spaced Comeback Queue**.
-- **Smart Practice Decks:** Filter instantly to **Active Studio & Interactive Labs (77 Qs)**, **Visual Diagram Labs (53 Qs)**, **Multi-Step Mastery Ladders (47 Qs)**, **10-Q Random Mini-Drill**, **Spaced Comeback Queue**, **Missed**, or **Bookmarked**.
-- **Full SSAT Toolkit:** Two-stage page-referenced hints, trap-by-trap explanations, **× Strikeout** elimination, **Practice vs. SSAT (−0.25) Scoring Mode**, **14 Visual Concept Cards**, **84 SSAT Vocab Flip Flashcards**, **Light/Dark theme toggle**, and **Zero external dependencies** (works 100% offline!).
+- **✍️ Dedicated `Write & Coach` Studio (36 Open-Ended Writing & Role-Play Challenges):**
+  - Type your own theses, noise-free messages, active-voice rewrites, subject lines, and real-life role-play responses—and get structured coaching (**Score 1–3**, **What Worked**, **One Way to Level Up**, **Your Idea Polished**, **How They Decoded It** listener reaction, and **Checklist Review**) with live **Revise & Re-Evaluate** loops!
+  - Powered by a secure Vercel serverless endpoint (`/api/evaluate`) backed by **Google Gemini** (`gemini-3.5-flash-lite` with automatic fallback)—plus an **Instant Local Communication Coach** that checks passive voice, Ear Test breath length, vague noise words, and `WIDLTO` cyberjargon offline even without an API key!
+- **247 interactive follow-up steps across 200 questions** (including **47 multi-step Mastery Ladders**, **18 theme-aware visual SVG models** across **78 steps** & all **14 Visual Concepts**, **27 Draft & Compare**, **14 Quick Triage Sorts**, **9 Real-Life Comm Simulators** [with custom typed responses!], **8 Sequence Builders**, **11 Say-It-Aloud Coach drills**, and **154 Quick Retrieval Checks**).
+- **Progress Saving & Backup:** Progress, streaks, Comeback Queue, Draft Notebook, Coach evaluations, and 84 Vocab flashcards save automatically in your browser (`localStorage`), with 1-click **Export / Import Progress (.json)** in `Review Hub → Progress & Backup` to move progress between devices.
+
+## Enabling Live Gemini AI Coach on Vercel (3 Quick Steps)
+1. Get a Gemini API key from **Google AI Studio** (`https://aistudio.google.com/apikey`) or your Google Cloud project's **APIs & Services → Credentials** (with Generative Language API enabled).
+2. In **Vercel → Project Settings → Environment Variables**, add:
+   - `GEMINI_API_KEY` = your Gemini API key *(required for live LLM coaching)*
+   - `COACH_PASSCODE` = *(optional)* a short family word/PIN if you want to restrict AI evaluations on the public URL
+   - `GEMINI_MODEL` = *(optional, defaults to `gemini-3.5-flash-lite` with automatic fallback)*
+3. Click **Redeploy** once in Vercel. Every device opening `https://ssat-communication-practice.vercel.app/` will automatically show a green **● Gemini AI** indicator—no login or key pasting required on Liam's laptop!
