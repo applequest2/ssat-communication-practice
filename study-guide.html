@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SSAT Middle Level Study Guide — Understanding Communication Skills (pp. 9–26)</title>
+  <title>SSAT Middle Level Study Guide — Chapters 01–02 (pp. 9–53)</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='34'%3E%F0%9F%93%9A%3C/text%3E%3C/svg%3E" />
   <script>
     (function() {
@@ -35,9 +35,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       font-size: 15px; line-height: 1.65;
     }
-    header {
-      position: sticky; top: 0; z-index: 20; background: var(--card); border-bottom: 1px solid var(--border);
-    }
+    header { position: sticky; top: 0; z-index: 20; background: var(--card); border-bottom: 1px solid var(--border); }
     .hdr-in {
       max-width: 960px; margin: 0 auto; padding: 12px 16px;
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
@@ -74,12 +72,22 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 12.5px; background: var(--surface); padding: 2px 5px; border-radius: 5px;
     }
+    .badge {
+      display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 5px;
+      background: var(--surface); border: 1px solid var(--divider); margin-right: 4px;
+    }
     .key-grid { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 14px; }
     .key-pill {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px;
       background: var(--surface); border: 1px solid var(--divider); border-radius: 6px; padding: 3px 7px;
     }
     .svg-box { overflow-x: auto; padding: 8px 0; }
+    .filter-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    select {
+      font-size: 13px; padding: 6px 10px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--fg);
+    }
     @media print {
       header, .no-print { display: none !important; }
       body { background: #fff !important; color: #000 !important; font-size: 12px; }
@@ -91,8 +99,8 @@
   <header>
     <div class="hdr-in">
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-        <a href="index.html" class="btn btn-primary">← Back to Practice Lab (100 Qs)</a>
-        <strong style="font-size:15px;">Parent &amp; Student SSAT Study Guide</strong>
+        <a href="index.html" class="btn btn-primary">← Back to Practice Lab (200 Qs)</a>
+        <strong style="font-size:15px;">Parent &amp; Student SSAT Study Guide (Ch. 01–02)</strong>
       </div>
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
         <button id="themeBtn" type="button" class="btn">🌙 Dark</button>
@@ -104,46 +112,46 @@
   <main>
     <section class="card">
       <h1>SSAT Middle Level Study Guide &amp; Parent Companion</h1>
-      <p class="muted"><em>Understanding Communication Skills</em> &amp; <em>Speaking and Writing</em> Intro (Pages 9–26)</p>
+      <p class="muted"><strong>Chapter 01:</strong> <em>Understanding Communication Skills</em> (pp. 9–26) &amp; <strong>Chapter 02:</strong> <em>Speaking and Writing</em> (pp. 27–53)</p>
       <div class="callout">
-        <strong>How to use together:</strong> Pair this guide with the <a href="index.html" style="color:var(--primary);font-weight:700;">Interactive Practice Lab</a> (100 five-choice SSAT questions, 100 research-backed quick reinforcement follow-ups, Spaced Comeback Queue, 38 flip flashcards, and live Skill Dashboard).
+        <strong>How to use together:</strong> Pair this guide with the <a href="index.html" style="color:var(--primary);font-weight:700;">Interactive Practice Lab</a>—featuring <strong>200 five-choice SSAT questions</strong> across 16 subchapters, <strong>200 tailored follow-ups</strong> (including 46 <em>Active Communication Studio</em> exercises: Draft &amp; Compare, Phrase Makeover, Approach Builder, and Say-It-Aloud Coach), <strong>Spaced Comeback Queue</strong>, <strong>84 SSAT vocab flashcards</strong>, and Liam's saved <strong>Phrase &amp; Draft Notebook</strong>.
       </div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>SSAT Skill Tested</th><th>Questions</th><th>What Strong 10-Year-Old Readers Practice</th></tr></thead>
+          <thead><tr><th>SSAT Skill Tested</th><th>Questions (200 Total)</th><th>What Strong 10-Year-Old Readers Practice</th></tr></thead>
           <tbody>
-            <tr><td><strong>Vocabulary in Context</strong></td><td>22</td><td>Using neighboring clues &amp; catching <em>secondary meanings</em> (e.g., <code>employ</code> = use, p. 18)</td></tr>
-            <tr><td><strong>Supporting Details</strong></td><td>21</td><td>Locating exact facts across sidebars, checklists, stats, and callout boxes</td></tr>
-            <tr><td><strong>Inference &amp; Reasoning</strong></td><td>16</td><td>Reading between the lines (e.g., why writing locks people into choices, p. 25)</td></tr>
-            <tr><td><strong>Real-World Application</strong></td><td>9</td><td>Transferring business frameworks to school, sports, and everyday situations</td></tr>
-            <tr><td><strong>SSAT Verbal: Synonyms &amp; Analogies</strong></td><td>9</td><td>Authentic 5-choice SSAT synonyms &amp; bridge-sentence analogies</td></tr>
-            <tr><td><strong>Main Idea &amp; Purpose</strong></td><td>8</td><td>Passing the "Umbrella Test" across multi-page spreads</td></tr>
-            <tr><td><strong>Author's Craft &amp; Structure</strong></td><td>8</td><td>Explaining why the author uses stats (47%, 15%), pull-quotes, diagrams, and tone</td></tr>
-            <tr><td><strong>Compare &amp; Synthesize</strong></td><td>7</td><td>Connecting ideas across pages (Golden vs. Platinum Rule; stereotyping on pp. 13, 17, 19)</td></tr>
+            <tr><td><strong>Vocabulary in Context</strong></td><td>55</td><td>Using neighboring clues & catching <em>secondary meanings</em> (e.g., <code>employ</code>, <code>legend</code>, <code>novel</code>, <code>principal</code>, <code>suspect</code>, <code>curt</code>, <code>allay</code>, <code>discern</code>)</td></tr>
+            <tr><td><strong>Supporting Details</strong></td><td>49</td><td>Locating exact facts, rules, and thresholds across sidebars, checklists, stats, and tables (80:20 rule, 3-second slides, >5 figures/tables)</td></tr>
+            <tr><td><strong>Inference & Reasoning</strong></td><td>25</td><td>Reading between the lines (why writing locks people in, why lengthy notes hurt confidence, why new context beats mystery-story writing)</td></tr>
+            <tr><td><strong>Real-World Application</strong></td><td>18</td><td>Transferring workplace speaking, writing, email, and report frameworks to school, sports, and everyday scenarios</td></tr>
+            <tr><td><strong>Author's Craft & Structure</strong></td><td>16</td><td>Explaining why the author uses stats (47%, 15%, 89%, 81%), visual metaphors, mystery-vs-news contrasts, and playful irony (<code>WIDLTO</code>)</td></tr>
+            <tr><td><strong>SSAT Verbal: Synonyms & Analogies</strong></td><td>15</td><td>Authentic 5-choice SSAT synonyms & bridge-sentence analogies drawn straight from both chapters</td></tr>
+            <tr><td><strong>Compare & Synthesize</strong></td><td>12</td><td>Connecting ideas across pages (Golden vs. Platinum Rule; Abstract vs. Executive Summary; Blueprinting vs. News-Story Order)</td></tr>
+            <tr><td><strong>Main Idea & Purpose</strong></td><td>10</td><td>Passing the 'Umbrella Test' across multi-page spreads and chapter maps</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="card">
-      <h2>The Learning Science Behind the 100 Quick Follow-Ups</h2>
-      <p>Passively reading an answer explanation creates an <em>illusion of mastery</em> that fades quickly. Cognitive-science research points to five best practices for turning quiz questions into lasting understanding for a 10-year-old:</p>
+      <h2>The Learning Science Behind Quick Checks &amp; the Active Studio</h2>
+      <p>Passively reading an answer explanation creates an <em>illusion of mastery</em>. Our 200 follow-ups blend cognitive-science retrieval drills with active communication production built specifically for upper-elementary learners:</p>
       <ol>
-        <li><strong>Test transfer, not identical repetition</strong> (<em>Butler, 2010; Butler, Godbole &amp; Marsh, 2013</em>): Following explanation feedback with a <strong>fresh scenario</strong> testing the same rule drives stronger long-term transfer than repeating the same wording.</li>
-        <li><strong>Keep follow-ups short and scaffolded for age 10</strong> (<em>Brod, 2021; Fiorella &amp; Mayer, 2016; Bisra et al., 2018</em>): Practice testing, predicting, and structured self-explanation work strongly in upper-elementary learners, whereas long unguided essays overload working memory.</li>
-        <li><strong>Neutralize multiple-choice "lure intrusions"</strong> (<em>Roediger &amp; Marsh, 2005; Butler &amp; Roediger, 2008</em>): Reading 4 plausible wrong SSAT distractors can plant false memories; immediate boundary checks wipe those lures out.</li>
-        <li><strong>Vary the cognitive angle ("desirable difficulties")</strong> (<em>Bjork &amp; Bjork, 2011, 2020; Dunlosky et al., 2013</em>): All 100 follow-ups rotate across five archetypes: <strong>⚡ Transfer (33)</strong>, <strong>🔤 Use the Word (25)</strong>, <strong>🎯 Spot the Trap (16)</strong>, <strong>❓ Why? (15)</strong>, and <strong>🔮 Predict (11)</strong>.</li>
-        <li><strong>Pair immediate checks with spaced comeback review</strong> (<em>Dunlosky et al., 2013; Butler, Karpicke &amp; Roediger, 2008</em>): Any missed/skipped question or missed follow-up automatically enters the <strong>Spaced Comeback Queue</strong> to revisit a day or two later, graduating once both are nailed.</li>
+        <li><strong>Generation Effect + Contrasting Cases (✍️ Draft &amp; Compare — 17 exercises):</strong> Drafting a quick 1–2 sentence thesis, active-voice rewrite, email subject line, or executive summary <em>before</em> seeing <strong>Weak vs. Strong</strong> expert models creates dramatically stronger transfer and secretly builds SSAT Writing Sample fluency (<em>Slamecka &amp; Graf, 1978; Schwartz &amp; Bransford, 1998</em>).</li>
+        <li><strong>Editorial Comparison (⚖️ Phrase Makeover — 14 exercises &amp; 🧩 Approach Builder — 9 exercises):</strong> Comparing two realistic versions side-by-side trains instant recognition of passive voice, wordy clutter, curt tone, and mystery-story organization.</li>
+        <li><strong>Physical &amp; Spoken Rehearsal (🎙️ Say It Aloud — 6 exercises):</strong> Practicing a 2-second pause, webcam framing, or 2-sentence teach-back aloud turns abstract speaking tips into real-world muscle memory (<em>Fiorella &amp; Mayer, 2016</em>).</li>
+        <li><strong>Immediate Lure-Clearing Checks (⚡ Transfer, 🔤 Use the Word, 🎯 Spot the Trap, ❓ Why?, 🔮 Predict — 154 exercises):</strong> Testing a fresh angle right after an SSAT question neutralizes multiple-choice distractor intrusions (<em>Butler, 2010; Roediger &amp; Marsh, 2005; Brod, 2021</em>).</li>
+        <li><strong>Spaced Comeback Queue:</strong> Missed questions or unmastered follow-ups automatically queue for spaced review a day or two later and graduate once mastered (<em>Dunlosky et al., 2013</em>).</li>
       </ol>
       <div class="callout callout-accent">
-        <strong>Parent Pro-Tip (The "10-Second Teach-Back"):</strong> After a tricky question, occasionally ask Liam: <em>"Can you explain that rule back to me in one sentence in your own words?"</em> Explaining aloud to someone else is one of the highest-leverage comprehension boosters (<em>Fiorella &amp; Mayer, 2016</em>).
+        <strong>Parent Pro-Tip (The Dinner-Table Notebook Check):</strong> Open the <strong>Skill Dashboard → Phrase &amp; Draft Notebook</strong> once or twice a week to read Liam's saved 1-sentence drafts together—celebrating crisp active verbs and playful hooks makes writing fun!
       </div>
     </section>
 
     <section class="card">
-      <h2>Visual Map: How Communication Works (pp. 10–25)</h2>
+      <h2>Visual Map 1: How Communication Works (Ch. 01, pp. 10–25)</h2>
       <div class="svg-box">
-        <svg viewBox="0 0 860 238" width="100%" style="min-width:620px;display:block;" role="img" aria-label="Communication Process Flowchart">
+        <svg viewBox="0 0 860 238" width="100%" style="min-width:620px;display:block;" role="img" aria-label="Chapter 01 Communication Process Flowchart">
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--primary)" />
@@ -152,112 +160,152 @@
               <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--muted)" />
             </marker>
           </defs>
-          <!-- Circular Feedback arc + label cleanly separated above -->
           <text x="425" y="15" text-anchor="middle" fill="var(--primary)" font-size="11.5" font-weight="700">Circular Feedback Loop (pp. 11, 17)</text>
           <path d="M 767 52 Q 425 14 80 52" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arr)" />
-
-          <!-- Main top row -->
           <rect x="10" y="54" width="140" height="54" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="2" />
           <text x="80" y="77" text-anchor="middle" fill="var(--fg)" font-size="13" font-weight="700">Sender</text>
           <text x="80" y="95" text-anchor="middle" fill="var(--muted)" font-size="11">Encodes (pp. 10, 16)</text>
-
           <line x1="150" y1="81" x2="210" y2="81" stroke="var(--primary)" stroke-width="2" marker-end="url(#arr)" />
-
           <rect x="214" y="54" width="170" height="54" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="2" />
           <text x="299" y="77" text-anchor="middle" fill="var(--fg)" font-size="13" font-weight="700">Medium &amp; Code</text>
           <text x="299" y="95" text-anchor="middle" fill="var(--muted)" font-size="11">Write / Speak / IM (pp. 17, 24–25)</text>
-
           <line x1="384" y1="81" x2="444" y2="81" stroke="var(--primary)" stroke-width="2" marker-end="url(#arr)" />
-
           <rect x="448" y="54" width="175" height="54" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="2" />
           <text x="535" y="77" text-anchor="middle" fill="var(--fg)" font-size="13" font-weight="700">Gatekeepers &amp; Noise</text>
           <text x="535" y="95" text-anchor="middle" fill="var(--muted)" font-size="11">Filter / Distort / Amplify (pp. 11, 23)</text>
-
           <line x1="623" y1="81" x2="683" y2="81" stroke="var(--primary)" stroke-width="2" marker-end="url(#arr)" />
-
           <rect x="687" y="54" width="160" height="54" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="2" />
           <text x="767" y="77" text-anchor="middle" fill="var(--fg)" font-size="13" font-weight="700">Primary Audience</text>
           <text x="767" y="95" text-anchor="middle" fill="var(--muted)" font-size="11">Decodes (pp. 18–22)</text>
-
-          <!-- Audience roles bottom row -->
           <rect x="240" y="166" width="180" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5" />
           <text x="330" y="189" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">Opinion Leaders (p. 23)</text>
           <text x="330" y="206" text-anchor="middle" fill="var(--muted)" font-size="11">Admired influencers</text>
-
           <rect x="445" y="166" width="190" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5" />
           <text x="540" y="189" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">Key Decision Makers (p. 23)</text>
           <text x="540" y="206" text-anchor="middle" fill="var(--muted)" font-size="11">Power over final outcome</text>
-
           <rect x="660" y="166" width="185" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5" />
           <text x="752" y="189" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">Secondary Audience (p. 22)</text>
           <text x="752" y="206" text-anchor="middle" fill="var(--muted)" font-size="11">Indirect readers / social media</text>
-
           <line x1="360" y1="166" x2="715" y2="110" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrM)" />
           <line x1="560" y1="166" x2="740" y2="110" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrM)" />
           <line x1="767" y1="108" x2="755" y2="164" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrM)" />
         </svg>
       </div>
+
+      <h2 style="margin-top:20px;">Visual Map 2: Speaking &amp; Writing Playbook (Ch. 02, pp. 27–53)</h2>
+      <div class="svg-box">
+        <svg viewBox="0 0 860 198" width="100%" style="min-width:620px;display:block;" role="img" aria-label="Chapter 02 Speaking and Writing Playbook Flowchart">
+          <text x="10" y="20" fill="var(--primary)" font-size="12" font-weight="700">PART A — SPEAKING WORKFLOW (pp. 28–39)</text>
+          <rect x="10" y="30" width="185" height="50" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="1.8" />
+          <text x="102" y="51" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.1 Plan Speech (pp. 28–31)</text>
+          <text x="102" y="68" text-anchor="middle" fill="var(--muted)" font-size="10.5">80:20 prep • 1 thesis • 2–3 pts</text>
+          <line x1="195" y1="55" x2="225" y2="55" stroke="var(--primary)" stroke-width="2" marker-end="url(#arr)" />
+
+          <rect x="229" y="30" width="185" height="50" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="1.8" />
+          <text x="321" y="51" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.2 Visuals (pp. 32–35)</text>
+          <text x="321" y="68" text-anchor="middle" fill="var(--muted)" font-size="10.5">Words+Pics • 3-sec slide rule</text>
+          <line x1="414" y1="55" x2="444" y2="55" stroke="var(--primary)" stroke-width="2" marker-end="url(#arr)" />
+
+          <rect x="448" y="30" width="185" height="50" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="1.8" />
+          <text x="540" y="51" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.3 Confidence (pp. 36–37)</text>
+          <text x="540" y="68" text-anchor="middle" fill="var(--muted)" font-size="10.5">Rehearse • Simple notes • Tech check</text>
+          <line x1="633" y1="55" x2="663" y2="55" stroke="var(--primary)" stroke-width="2" marker-end="url(#arr)" />
+
+          <rect x="667" y="30" width="183" height="50" rx="10" fill="var(--surface)" stroke="var(--primary)" stroke-width="1.8" />
+          <text x="758" y="51" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.4 Deliver (pp. 38–39)</text>
+          <text x="758" y="68" text-anchor="middle" fill="var(--muted)" font-size="10.5">Connect + Blueprint + Webcam</text>
+
+          <text x="10" y="116" fill="var(--primary)" font-size="12" font-weight="700">PART B — WRITING CRAFT &amp; FORMATS (pp. 40–53)</text>
+          <rect x="10" y="126" width="185" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.8" />
+          <text x="102" y="148" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.5 Craft (pp. 40–45)</text>
+          <text x="102" y="165" text-anchor="middle" fill="var(--muted)" font-size="10.5">News-story order • Active • Ear test</text>
+          <line x1="195" y1="152" x2="225" y2="152" stroke="var(--muted)" stroke-width="1.8" marker-end="url(#arrM)" />
+
+          <rect x="229" y="126" width="185" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.8" />
+          <text x="321" y="148" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.6 Letters (pp. 46–47)</text>
+          <text x="321" y="165" text-anchor="middle" fill="var(--muted)" font-size="10.5">Concise ≠ Curt • Cool down 24h</text>
+          <line x1="414" y1="152" x2="444" y2="152" stroke="var(--muted)" stroke-width="1.8" marker-end="url(#arrM)" />
+
+          <rect x="448" y="126" width="185" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.8" />
+          <text x="540" y="148" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.7 Email &amp; IM (pp. 48–51)</text>
+          <text x="540" y="165" text-anchor="middle" fill="var(--muted)" font-size="10.5">WIDLTO • Checklist • Status etiquette</text>
+          <line x1="633" y1="152" x2="663" y2="152" stroke="var(--muted)" stroke-width="1.8" marker-end="url(#arrM)" />
+
+          <rect x="667" y="126" width="183" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.8" />
+          <text x="758" y="148" text-anchor="middle" fill="var(--fg)" font-size="12.5" font-weight="700">2.8 Reports (pp. 52–53)</text>
+          <text x="758" y="165" text-anchor="middle" fill="var(--muted)" font-size="10.5">Front • Exec Summary • End Matter</text>
+        </svg>
+      </div>
     </section>
 
     <section class="card">
-      <h2>Decoding the 10 "Grown-Up" Concepts (pp. 9–26)</h2>
-      <h3>1. Encoding, Decoding &amp; "Noise" (pp. 10–11, 17)</h3>
-      <p>Sending an idea is like packing a suitcase (<strong>encoding</strong> thoughts into agreed-upon symbols) so the receiver unpacks the exact same idea (<strong>decoding</strong>). <strong>Noise</strong> is anything in the way—poor writing, bad Wi-Fi (p. 11), competing "message traffic," or rivals trying to <em>deflect, distort, or disable</em> your message (p. 17). Communication succeeds only when sender and receiver share the same meaning.</p>
+      <h2>Chapter 01 Key Concepts Decoded (pp. 9–26)</h2>
+      <h3>1. Encoding, Decoding, Noise &amp; 6 Principles (pp. 10–11, 17)</h3>
+      <p>Sending an idea is packing a suitcase (<strong>encoding</strong> into agreed-upon symbols) so the receiver unpacks the exact same idea (<strong>decoding</strong>) past <strong>noise</strong>. Communication spans 4 levels (<em>Intrapersonal, Interpersonal, Organizational, Mass</em>) and is always <em>Dynamic, Continuous, Circular, Unrepeatable, Irreversible,</em> and <em>Complex</em>.</p>
 
-      <h3>2. The 4 Levels &amp; 6 Universal Principles (pp. 10–11)</h3>
-      <p><strong>Levels:</strong> <em>Intrapersonal</em> (within yourself), <em>Interpersonal</em> (between people), <em>Organizational</em> (layers of authority), and <em>Mass/Public</em> (one source to many simultaneously). <strong>Principles:</strong> always <em>Dynamic</em>, <em>Continuous</em> (even hanging up sends a message), <em>Circular</em>, <em>Unrepeatable</em>, <em>Irreversible</em> (words can't be "unsaid"), and <em>Complex</em>.</p>
+      <h3>2. Cultural Awareness vs. Stereotyping &amp; Unconscious Bias (pp. 12–13, 17, 19)</h3>
+      <p>Learn cultural expectations while treating every person as an individual. <strong>Unconscious bias</strong> acts like invisible tinted sunglasses; p. 19 cites studies finding <strong>no statistically significant difference</strong> in how professional men and women respond to stimuli.</p>
 
-      <h3>3. Cultural Awareness vs. Stereotyping &amp; Unconscious Bias (pp. 12–13, 17, 19)</h3>
-      <p>Backgrounds shape expectations (pp. 12, 18), yet you must still treat every person as a unique individual and fight stereotypes (pp. 13, 17, 19). <strong>Unconscious bias</strong> acts like invisible tinted sunglasses coloring how we react to outside stimuli. Page 19 adds evidence: studies show <strong>no statistically significant difference</strong> in how professional men and women respond to stimuli.</p>
+      <h3>3. Workplace Accountability, Oral vs. Written Culture &amp; Key Stats (pp. 14–19)</h3>
+      <p>Higher roles mean greater <strong>accountability</strong> (records are <em>"communication to yourself that may later be read by others"</em>), flexibility during <strong>constant flux</strong> (except never signing/sharing falsehoods), and adapting to written vs. <strong>oral</strong> cultures. Good communicators lead firms with <strong>47% higher returns to shareholders</strong> (p. 16); organizations spend <strong>15% of time in meetings</strong> (p. 19).</p>
 
-      <h3>4. Accountability, Constant Flux &amp; Ethical Limits (p. 14)</h3>
-      <p>Higher responsibility means greater <strong>accountability</strong>—requiring clear records (<em>"communication to yourself that may later be read by others"</em>). Companies are in <strong>constant flux</strong> (continuous change), so adapt flexibly—<strong>except one firm ethical line:</strong> never sign a false document or pass along information you know isn't true.</p>
-
-      <h3>5. Written vs. "Oral" Organizational Culture (p. 15)</h3>
-      <p>Some organizations require issues to be circulated in email before meetings; <strong>oral</strong> organizations talk ideas through aloud before writing anything down. Adapt to the group's existing culture rather than demanding it adapt to you.</p>
-
-      <h3>6. "47% Higher Returns to Shareholders" &amp; "15% Time in Meetings" (pp. 16, 19)</h3>
-      <p><strong>Shareholders</strong> own shares of a company (like four friends each chipping in $5 for a lemonade stand). Companies led by good communicators report <strong>47% higher returns</strong> (p. 16), and the average organization spends <strong>15% of its collective time in meetings</strong> (p. 19)—making careful planning essential.</p>
-
-      <h3>7. Abraham Maslow's Hierarchy of Needs &amp; Socioeconomic Status (p. 20)</h3>
-      <p>Psychologist <strong>Abraham Maslow</strong> showed basic needs (food, housing, safety) come first; higher-level needs like <strong>self-actualization</strong> (becoming the best version of yourself) only matter once basic needs are met. <strong>Socioeconomic status</strong> combines income, education, occupation, neighborhood, friends, and family into one picture of social <strong>prestige</strong>.</p>
-
-      <h3>8. Ego Involvement &amp; Emotional Temperature (pp. 22–23)</h3>
-      <p><em>How an audience feels</em> matters even more than <em>what they know</em> (like a talk on tax reform). Greater <strong>ego involvement</strong> (passion) = a <strong>narrower</strong> range of viewpoints they'll accept; people are far more open-minded when <strong>indifferent</strong>.</p>
-
-      <h3>9. The 5 Audience Roles (pp. 22–23)</h3>
-      <p><strong>Primary Audience</strong> (direct receivers), <strong>Secondary Audience</strong> (indirect readers: reporters, competitors, union organizers, viral social media), <strong>Gatekeepers</strong> (people/platforms that <em>filter, block, leak, distort, or amplify</em>), <strong>Opinion Leaders</strong> (admired influencers), and <strong>Key Decision Makers</strong> (power over the final outcome).</p>
-
-      <h3>10. Golden Rule vs. Platinum Rule &amp; Writing vs. Speaking (pp. 24–26)</h3>
-      <p>Ignore lazy instinct (don't email bad news just to dodge confrontation; don't phone a complex topic needing diagrams). Weigh audience preference + medium strengths. Tony Alessandra's <strong>Platinum Rule</strong> (p. 25) upgrades the Golden Rule to: <em>"Treat others as THEY want to be treated."</em> <strong>Writing</strong> creates a permanent record, precision, appendices, and helps non-native speakers read at their own pace (p. 24). <strong>Speaking</strong> adds nonverbal cues, invites ideas, and uncovers objections before writing makes people feel locked in—because discussion feels <strong>transitory</strong> and flexible (p. 25). Both presenting and formal writing feel <strong>daunting</strong> and share three keys: <strong>clear thinking, preparation, and practice</strong> (p. 26).</p>
+      <h3>4. Maslow's Hierarchy, Ego Involvement, 5 Audience Roles &amp; Platinum Rule (pp. 20–26)</h3>
+      <p><strong>Maslow's pyramid</strong> puts basic survival/safety before <strong>self-actualization</strong>; <strong>socioeconomic status</strong> blends income, education, occupation, neighborhood, friends, and family. Higher <strong>ego involvement</strong> narrows open-mindedness. Know all 5 roles (<em>Primary, Secondary, Gatekeepers, Opinion Leaders, Key Decision Makers</em>). Upgrade to Tony Alessandra's <strong>Platinum Rule</strong> (<em>"Treat others as THEY want to be treated"</em>, p. 25): writing gives permanence/precision, speaking feels <strong>transitory</strong> and draws out objections, and both require <strong>clear thinking, preparation, and practice</strong> (p. 26).</p>
     </section>
 
     <section class="card">
-      <h2>Master SSAT Vocabulary Table (38 Words from pp. 10–26)</h2>
+      <h2>Chapter 02 Key Concepts Decoded (pp. 27–53)</h2>
+      <h3>5. Speech Planning: 80:20 Rule, Staples Case Study &amp; 8 Steps (pp. 28–31)</h3>
+      <p><em>Content is king</em>—spend <strong>80%</strong> of your time on research/preparation and <strong>20%</strong> on practice/delivery (p. 28). In the <strong>Staples Los Angeles case study</strong> (p. 29), Elizabeth Allen prepped CEO Tom Stemberg by trimming to 1–2 main points, adding local anecdotes, and showing why a Boston firm's LA partnership would be productive and long-term. Follow the <strong>8 Steps</strong> (pp. 30–31): 1-sentence thesis → 2–3 main points → compelling, recent, transparent proof → structure → 1-page outline → visuals → script/bullets (<em>speak TO listeners, don't read!</em>) → delivery notes.</p>
+
+      <h3>6. Visual Support &amp; The 3-Second Slide Rule (pp. 32–35)</h3>
+      <p>People recognize ideas best through <strong>words + pictures combined</strong>; <strong>89%</strong> of presenters use PowerPoint (p. 32). Pick the right chart (pie/bar/line, p. 33), make <strong>simplicity</strong> #1, use consistent color conventions (<strong>red = loss, black = profit</strong>) with a clear <strong>legend</strong> (p. 34), and obey the <strong>3-second maximum slide rule</strong> (p. 35)—few key words, no generic stock art, and fresh <strong>novel</strong> tools when templates feel dull.</p>
+
+      <h3>7. Confidence, Extemporaneous Delivery &amp; Virtual Talks (pp. 36–39)</h3>
+      <p>Rehearsal cures nerves by fixing timing and rough transitions; great <strong>extemporaneous</strong> speakers aren't winging it or memorizing word-for-word—they're deeply prepared with simple glanceable notes (p. 36). Run the <strong>8-point prep checklist</strong> (p. 37) and remember listeners value your expertise if you get <em>cold feet</em>. Nobody is born a great speaker (p. 38); on video calls, mute notifications, slightly exaggerate gestures in frame, switch back to your face between slides, and ask cameras on to <strong>gauge</strong> interest. Balance <strong>Make a Connection</strong> (authenticity, stories, local hooks) with <strong>Help Them Understand</strong> (<strong>blueprint</strong> up front, familiar→unfamiliar, process→detail, p. 39).</p>
+
+      <h3>8. Becoming a Better Writer: Transparent &amp; News-Story Order (pp. 40–45)</h3>
+      <p><strong>81%</strong> of businesspeople say poor writing wastes time (p. 41). Good writing is <strong>transparent</strong> (ideas shine right through), organized top-down like a <strong>news story</strong> rather than a <strong>mystery story</strong>—directions before reasons, requests before justifications, conclusions before details, solutions before problems (p. 42). Use active voice, limit "not," cut vague qualifiers (<em>very/slightly</em>), pause before editing objectively, ask direct <code>?</code> questions, pass the <strong>ear test</strong> (one breath per sentence), cut clichés (superficial!), separate facts from opinions, and embrace crisp modern style (natural ending prepositions, contractions, personal pronouns, consistent present tense, short transitions).</p>
+
+      <h3>9. Letters, Email, IM, Intranets &amp; Formal Reports (pp. 46–53)</h3>
+      <p><strong>Letters</strong> carry formal/legal weight (or attach as a PDF to email, p. 46); stay concise without turning <strong>curt</strong>, sleep overnight on angry replies, match warm tone to good/bad news, and test-market unavoidable form letters (p. 47). <strong>Email/IM</strong>: end reply loops (<em>"no reply needed"</em> / <em>"Thanks in advance"</em>), watch CC traffic, skip cyberjargon (<strong>WIDLTO</strong> = when in doubt, leave them out, p. 49), check the 6-item inappropriate-email checklist, check email on intervals (sorting junk &gt;3 hrs/week = red flag, p. 50), respect <em>"away"/"busy"</em> statuses on Slack/Teams, use <strong>intranets</strong> for private internal sharing, and save SMS for quick alerts (p. 51). <strong>Reports</strong> (pp. 52–53) divide into <em>Front Matter</em> (Title Page, 1-paragraph <strong>Abstract</strong>, TOC, List of Figures/Tables if <strong>&gt;5</strong>, optional Foreword/Preface), <em>Main Body</em> (multi-page <strong>Executive Summary</strong> for busy leaders, Main Text, Conclusion), and <em>End Matter</em> (<strong>Bibliography</strong>, <strong>Appendices</strong>, <strong>Glossary</strong>, <strong>Index</strong>)—always paired with a courtesy cover letter/email.</p>
+    </section>
+
+    <section class="card">
+      <h2>Master SSAT Vocabulary Table (84 Words from Chapters 01–02)</h2>
+      <div class="filter-row no-print">
+        <label for="guideVocabCh" class="muted"><strong>Filter Chapter:</strong></label>
+        <select id="guideVocabCh">
+          <option value="all">All 84 Words (Ch. 01 + Ch. 02)</option>
+          <option value="1">Chapter 01 Only (38 Words • pp. 10–26)</option>
+          <option value="2">Chapter 02 Only (46 Words • pp. 28–53)</option>
+        </select>
+      </div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Word</th><th>Page</th><th>Plain-English Meaning</th><th>SSAT Synonym</th><th>Memory Trick</th></tr></thead>
+          <thead><tr><th>Ch.</th><th>Word</th><th>Page</th><th>Plain-English Meaning</th><th>SSAT Synonym</th><th>Memory Trick</th></tr></thead>
           <tbody id="vocabTableBody"></tbody>
         </table>
       </div>
     </section>
 
     <section class="card">
-      <h2>Suggested 7-Day Study Plan &amp; Dinner-Table Chats</h2>
+      <h2>Suggested 14-Day Study Plan &amp; Dinner-Table Prompts</h2>
       <ul>
-        <li><strong>Day 1 — Quiz 1 (pp. 9–11, 13 Qs):</strong> Ask Liam for an example of <em>irreversible</em> words and one time he used <em>intrapersonal</em> communication today.</li>
-        <li><strong>Day 2 — Quiz 2 (pp. 12–13, 12 Qs):</strong> Discuss how to learn about someone's culture (p. 12) without stereotyping (p. 13).</li>
-        <li><strong>Day 3 — Quiz 3 (pp. 14–15, 11 Qs):</strong> Ask whether his classroom is more of a written or oral culture, and why good records talk to your future self.</li>
-        <li><strong>Day 4 — Quiz 4A (pp. 16–18, Q37–Q47):</strong> Pick a school topic—who is the best messenger (p. 16), and what "noise" might compete with it (p. 17)?</li>
-        <li><strong>Day 5 — Quiz 4B (pp. 19–21, Q48–Q58):</strong> Have Liam explain Maslow's pyramid (p. 20) in his own words, plus why over-promising causes disappointment (p. 21).</li>
-        <li><strong>Day 6 — Quiz 5 &amp; Quiz 6 (pp. 22–26, 27 Qs):</strong> Ask for a real example where the <em>Platinum Rule</em> beats the <em>Golden Rule</em> (p. 25).</li>
-        <li><strong>Day 7 — Quiz 7 Capstone (15 Qs) + Spaced Comeback Queue:</strong> Turn on <strong>SSAT Scoring Mode (−0.25)</strong> and clear every item in the Comeback Queue!</li>
+        <li><strong>Days 1–7 — Chapter 01 (Subchapters 1.1–1.7, 100 Qs):</strong> Work 1 subchapter per day (pp. 9–26), discussing real-life examples of <em>irreversible</em> words, <em>Maslow's pyramid</em>, <em>gatekeepers</em>, and the <em>Platinum Rule</em>.</li>
+        <li><strong>Day 8 — 2.1 Planning Your Speech (pp. 27–31, 13 Qs):</strong> Try the ✍️ Thesis Statement draft together and ask Liam how the 80:20 rule applies to his next school project.</li>
+        <li><strong>Day 9 — 2.2 Visual Support (pp. 32–35, 12 Qs):</strong> Flash a slide from a school or magazine article for 3 seconds—did it pass the 3-second test?</li>
+        <li><strong>Day 10 — 2.3 Confidence &amp; 2.4 Delivery (pp. 36–39, 19 Qs):</strong> Do two 🎙️ Say-It-Aloud rehearsals together—practice eye contact, pausing 2 seconds after a hook, and blueprinting a 1-minute mini-talk!</li>
+        <li><strong>Day 11 — 2.5 Becoming a Better Writer (pp. 40–45, 18 Qs):</strong> Read Liam's ✍️ Active Voice &amp; News-Story Order drafts from the Notebook and test a paragraph aloud with the <em>ear test</em>.</li>
+        <li><strong>Day 12 — 2.6 Business Letters (pp. 46–47, 9 Qs):</strong> Role-play a warm bad-news opening and talk about why the 24-Hour Cool-Down Rule beats angry texting.</li>
+        <li><strong>Day 13 — 2.7 Email &amp; IM + 2.8 Reports (pp. 48–53, 21 Qs):</strong> Quiz Liam on <em>WIDLTO</em>, <em>Abstract vs. Executive Summary</em>, and <em>Glossary vs. Index</em>.</li>
+        <li><strong>Day 14 — 2.9 Ch. 02 Capstone + Global Comeback Queue:</strong> Turn on <strong>SSAT Scoring Mode (−0.25)</strong>, clear the Spaced Comeback Queue, and celebrate Liam's Phrase &amp; Draft Notebook!</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>Complete 100-Question Quick Answer Key</h2>
-      <p class="muted">Balanced at exactly 20 each of A, B, C, D, E. Difficulty: <strong>F</strong> = Foundation · <strong>T</strong> = Target SSAT · <strong>C</strong> = Challenge.</p>
+      <h2>Complete 200-Question Quick Answer Key</h2>
+      <p class="muted">Both Chapter 01 (Q1–Q100) and Chapter 02 (Q101–Q200) are independently balanced at exactly 20 each of A, B, C, D, E (40 each overall). Difficulty: <strong>F</strong> = Foundation · <strong>T</strong> = Target SSAT · <strong>C</strong> = Challenge.</p>
       <div id="answerKeyBox"></div>
     </section>
   </main>
@@ -276,59 +324,18 @@
     });
     syncTheme();
 
-    var VOCAB = [
-      ["impede","p. 10","Hinder, slow down, or block progress","obstruct","Latin 'ped' = foot (tying feet together!)"],
-      ["encode / decode","p. 10","Put into symbols / translate back to meaning","compose / interpret","Sender ENcodes; receiver DEcodes"],
-      ["intrapersonal","p. 10","Happening within oneself","internal","intra- = inside (intramural)"],
-      ["interpersonal","p. 10","Happening between/among people","social","inter- = between (interstate)"],
-      ["simultaneously","p. 10","Happening at the exact same time","concurrently","Live broadcast hits everyone at once"],
-      ["concise","p. 11","Brief and free of unnecessary words","succinct","Opposite: verbose (wordy)"],
-      ["dynamic","p. 11","Constantly changing and active","ever-changing","Opposite: static (still)"],
-      ["irreversible","p. 11","Impossible to undo or take back","irrevocable","ir- (not) + reversible"],
-      ["disregard","p. 11","Ignore or pay no attention to","overlook","dis- (away) + regard (notice)"],
-      ["impaired","p. 12","Weakened, damaged, or reduced","diminished","Blurry vision = impaired sight"],
-      ["inadequate","p. 12","Not enough; falling short","insufficient","in- (not) + adequate (enough)"],
-      ["vague","p. 13","Unclear, fuzzy, not specific","ambiguous","Opposite: precise / specific"],
-      ["unconscious bias","p. 13","Hidden, automatic mental leaning","implicit prejudice","Tinted glasses you forgot you're wearing"],
-      ["stimuli","pp. 13, 19","Outside events/signals triggering a reaction","triggers","Plural of stimulus (bio & psych!)"],
-      ["accommodate","pp. 14, 15","Adjust or adapt to fit needs/conditions","adapt to","Make things fit comfortably"],
-      ["accountable","p. 14","Responsible and expected to explain actions","answerable","Able to give an account (records!)"],
-      ["flux","p. 14","Continuous change or shifting","constant change","Latin = flow (fluid, fluent)"],
-      ["constitute","p. 14","Make up, form, or amount to","comprise","Watch double negatives (never constitutes)"],
-      ["oral","p. 15","Spoken aloud rather than written","spoken","Don't confuse with aural (heard)"],
-      ["compel","p. 16","Force or strongly urge to act","oblige","Latin 'pel' = drive (propel, repel)"],
-      ["impart","p. 17","Communicate, share, or pass on info","convey","NOT 'split apart'—give a share of!"],
-      ["distort","pp. 17, 23","Twist out of true shape; misrepresent","warp","Latin 'tort' = twist (funhouse mirror)"],
-      ["employ","p. 18","Make use of (SSAT secondary meaning!)","utilize","'Vocabulary you employ' = words you use"],
-      ["affiliation","p. 18","Official connection or group membership","association","Political or club tie"],
-      ["predominantly","p. 19","Mainly; for the most part","chiefly","Spot 'dominant' right inside"],
-      ["collective","p. 19","Combined or shared across a group","communal","collect = gather together"],
-      ["prestige","p. 20","Widespread respect or social standing","distinction","Adjective: prestigious"],
-      ["conformity","p. 21","Going along with group behavior/norms","compliance","con- (together) + form (shape)"],
-      ["tangible","p. 21","Concrete, real, clearly observable","palpable","Latin 'tang' = touch (tangent)"],
-      ["devise","pp. 22, 25","Thoughtfully plan, design, or invent","formulate","devise (verb) vs. device (noun)"],
-      ["indifferent","p. 23","Having no strong feeling either way","apathetic","NOT angry, NOT identical!"],
-      ["criteria","pp. 23, 24","Standards or rules used to judge","benchmarks","Plural of criterion; NOT criticism!"],
-      ["amplify","p. 23","Make louder, stronger, or wider","magnify","Guitar amp blasts sound wider"],
-      ["maxim","p. 25","Short, wise saying or guiding rule","proverb / adage","NOT maximum!"],
-      ["elicit","p. 25","Draw out or bring forth ideas/answers","evoke","elicit (draw out) vs. illicit (illegal)"],
-      ["transitory","p. 25","Temporary, passing quickly","fleeting / ephemeral","Spot 'transit' (passing through)"],
-      ["daunting","p. 26","Intimidating or discouragingly difficult","formidable","Opposite: undaunted (fearless)"],
-      ["correspondence","p. 26","Exchanged written letters or emails","written exchange","Also can mean 'match'—check context!"]
-    ];
-    document.getElementById("vocabTableBody").innerHTML = VOCAB.map(function(v) {
-      return "<tr><td><strong>" + v[0] + "</strong></td><td>" + v[1] + "</td><td>" + v[2] + "</td><td><code>" + v[3] + "</code></td><td>" + v[4] + "</td></tr>";
-    }).join("");
+    var VOCAB = [[1, "impede", "p. 10", "To hinder, slow down, or block progress.", "obstruct / hinder", "Latin 'ped' = foot (like tying someone's feet together so they can't walk smoothly!)."], [1, "encode / decode", "p. 10", "Encode: turn ideas into symbols/words. Decode: translate symbols back into meaning.", "compose / interpret", "Sender ENcodes (puts IN code); receiver DEcodes (takes OUT of code)."], [1, "intrapersonal", "p. 10", "Happening within oneself (e.g., silent thinking).", "internal / self-directed", "Prefix 'intra-' = within/inside (like intramural sports inside one school)."], [1, "interpersonal", "p. 10", "Happening between or among different people.", "social / relational", "Prefix 'inter-' = between (like an interstate highway connecting states)."], [1, "simultaneously", "p. 10", "Happening at the exact same time.", "concurrently / at once", "Live TV reaches millions simultaneously—all in the same instant."], [1, "concise", "p. 11", "Brief, crisp, and free of unnecessary words.", "succinct / terse", "Opposite = verbose (wordy). Paired on p. 11 with 'clear' and 'to the point.'"], [1, "dynamic", "p. 11", "Constantly changing, active, and full of energy.", "ever-changing / energetic", "Opposite = static (frozen still). Communication never freezes in place."], [1, "irreversible", "p. 11", "Impossible to undo, reverse, or take back.", "irrevocable / permanent", "Prefix 'ir-' = not; you cannot 'unsay' words once spoken."], [1, "disregard", "p. 11", "To ignore or pay no attention to.", "ignore / overlook", "'Dis-' (away/not) + 'regard' (pay attention to)."], [1, "impaired", "p. 12", "Weakened, damaged, or working less effectively.", "diminished / weakened", "E.g., impaired hearing or blurry vision blocks sensory info."], [1, "inadequate", "p. 12", "Not enough; falling short of what is required.", "insufficient / lacking", "'In-' (not) + 'adequate' (enough)."], [1, "vague", "p. 13", "Unclear, fuzzy, or lacking exact detail.", "ambiguous / imprecise", "Opposite = specific / precise. 'Do better soon' is vague!"], [1, "unconscious bias", "p. 13", "Automatic, hidden mental leaning that shapes judgment without awareness.", "implicit prejudice", "Like tinted glasses you don't realize you're wearing."], [1, "stimuli", "pp. 13, 19", "Events, signals, or things outside us that trigger a reaction (plural of stimulus).", "triggers / cues", "Used in biology AND psychology: sunlight or a speaker's tone can be a stimulus."], [1, "accommodate", "pp. 14, 15", "To adjust or adapt to fit someone's needs or changing conditions.", "adapt to / oblige", "Think of a hotel accommodating guests—making things fit comfortably for them."], [1, "accountable", "p. 14", "Responsible for your actions and expected to explain them.", "answerable / responsible", "Literally able to 'give an account' (explain what happened with records!)."], [1, "flux", "p. 14", "Continuous change, flow, or shifting.", "instability / constant change", "Latin root = flow (same family as 'fluid' and 'fluent')."], [1, "constitute", "p. 14", "To make up, form, or amount to.", "comprise / amount to", "Watch double negatives: 'never constitutes a reason' = never counts as a valid reason."], [1, "oral", "p. 15", "Spoken aloud rather than written.", "spoken / verbal", "Don't mix up with 'aural' (heard by the ear)!"], [1, "compel", "p. 16", "To force or strongly urge someone to act.", "oblige / urge forcefully", "Latin 'pel' = push/drive (just like propel, repel, expel)."], [1, "impart", "p. 17", "To pass on, share, or communicate knowledge/information.", "convey / bestow", "Trap alert: does NOT mean 'split apart'—it means 'give a share of'!"], [1, "distort", "pp. 17, 23", "To twist out of true shape or misrepresent the truth.", "warp / misrepresent", "Latin 'tort' = twist (like a funhouse mirror distorting your reflection)."], [1, "employ", "p. 18", "To make use of (classic SSAT secondary meaning!).", "utilize / apply", "'The vocabulary you employ' = the words you USE—not hiring words for a job!"], [1, "affiliation", "p. 18", "Official connection, membership, or tie to an organization or group.", "association / alliance", "E.g., political affiliation, club affiliation, or school affiliation."], [1, "predominantly", "p. 19", "Mainly; for the most part.", "chiefly / primarily", "Spot 'dominant' right inside the word!"], [1, "collective", "p. 19", "Shared, gathered, or combined across a whole group.", "joint / communal", "'Collective time' = the combined hours of everyone in the organization."], [1, "prestige", "p. 20", "Widespread respect, high standing, or admiration in society.", "repute / distinction", "Related adjective: 'prestigious' (as in prestigious independent schools!)."], [1, "conformity", "p. 21", "Matching or going along with the behavior or norms of a group.", "compliance / adherence", "'Con-' (together) + 'form' (shape): taking the same shape as peers."], [1, "tangible", "p. 21", "Real, concrete, able to be touched or clearly observed.", "palpable / concrete", "Latin 'tang' = touch (like a tangent touching a circle). Opposite = intangible."], [1, "devise", "pp. 22, 25", "To thoughtfully invent, design, or work out a plan.", "formulate / contrive", "Notice the 's': 'devise' (verb = plan/create) vs. 'device' (noun = gadget)."], [1, "indifferent", "p. 23", "Having no strong feeling or interest either way.", "apathetic / neutral", "NOT 'angry' and NOT 'identical'—it means shrugging 'I don't mind either way.'"], [1, "criteria", "pp. 23, 24", "Standards or rules used to judge and make a decision (plural of criterion).", "benchmarks / standards", "Don't confuse with 'criticism'! Think of a grading rubric's standards."], [1, "amplify", "p. 23", "To make louder, stronger, or wider in reach.", "magnify / boost", "Just like a guitar amplifier (amp) blasts music to the back row!"], [1, "maxim", "p. 25", "A short, wise saying expressing a general rule of conduct.", "proverb / adage", "Don't confuse with 'maximum'! The Golden Rule is an age-old maxim."], [1, "elicit", "p. 25", "To draw out or bring forth ideas, answers, or reactions.", "evoke / extract", "Homophone trap: 'elicit' (draw out) vs. 'illicit' (illegal)!"], [1, "transitory", "p. 25", "Temporary, short-lived, passing quickly rather than permanent.", "fleeting / ephemeral", "Spot 'transit' (passing through): spoken chats pass quickly and flexibly."], [1, "daunting", "p. 26", "Seeming difficult to face; intimidating or overwhelming.", "intimidating / formidable", "Opposite = undaunted (fearless and brave!)."], [1, "correspondence", "p. 26", "Communication by exchanging written letters or emails.", "written exchange / letters", "Can also mean 'a close match' in other SSAT passages—check context!"], [2, "substance", "p. 28", "Meaningful core content and real depth of knowledge (not just flashy style).", "core content / essence", "'All style and no substance' = flashy package with nothing solid inside!"], [2, "tailor", "p. 28", "Adapt or customize carefully to fit a specific audience or purpose.", "customize / adapt", "Just like a tailor hems a suit to fit ONE exact person!"], [2, "anecdote", "p. 29", "A brief, engaging true story or incident used to illustrate a point.", "short story / vignette", "SSAT trap: ANECdote = story; ANTIdote = medicine against poison!"], [2, "thesis", "p. 30", "A crisp one-sentence declaration of your central claim or goal.", "central claim / proposition", "Every main point in your speech or essay must point back to your thesis!"], [2, "compelling", "p. 30", "Powerfully convincing and able to hold attention strongly.", "persuasive / convincing", "Shares root 'pel' (drive) with 'compel'—compelling proof drives listeners to agree!"], [2, "transparent", "pp. 30, 40", "Open and honest (evidence); clear and unobtrusive so ideas shine straight through (writing).", "candid / crystal-clear", "Clean glass lets you see the view without noticing the window!"], [2, "principal", "pp. 30–31", "As an adjective: main, primary, or most important.", "chief / primary", "PrinciPAL (adj.) = #1 / main; principLE (noun) = a ruLE!"], [2, "manuscript", "pp. 31, 36", "The full written-out text of a speech, book, or document.", "full script / written text", "Latin 'manu' (hand, like manual) + 'script' (written)!"], [2, "spatial", "p. 33", "Relating to physical space, position, distance, or geographic layout.", "positional / geographic", "Spot 'space' inside 'spatial'—maps and floor plans show spatial patterns!"], [2, "legend", "p. 34", "Secondary meaning: an explanatory key on a chart or map decoding colors and symbols.", "chart key / guide", "SSAT secondary-meaning trap: on a graph, NOT a myth or sports star!"], [2, "essence", "p. 34", "The core, most essential nature or central heart of an idea.", "core / crux", "Same family as 'essential'—boil an idea down to what truly matters!"], [2, "novel", "p. 35", "Secondary meaning (adjective): fresh, new, original, and unlike the usual routine.", "innovative / original", "Latin 'novus' = new (innovate, renovate)—don't confuse adj. 'novel' with a storybook!"], [2, "generic", "p. 35", "Bland, commonplace, cookie-cutter, lacking specific connection.", "commonplace / standard", "Watch the look-alike trap: geneRic (general/plain) vs. geneTic (DNA)!"], [2, "reassuring", "p. 36", "Calming doubts and restoring comfort or confidence.", "comforting / encouraging", "Re- (again) + assure (make sure/confident)!"], [2, "extemporaneously", "p. 36", "Delivered smoothly without reading word-for-word ('from the heart'), backed by deep prep.", "unscripted / naturally", "Latin 'ex tempore' (out of the moment)—looks effortless BECAUSE of smart rehearsal!"], [2, "allotted", "p. 37", "Assigned, apportioned, or set aside as a specific share (such as time).", "allocated / designated", "Spot 'lot' inside 'allotted'—giving someone their exact slot or share!"], [2, "expertise", "p. 37", "Deep skill or specialized knowledge in a particular subject.", "mastery / proficiency", "Spot 'expert' right at the front—audiences invite you for your expertise!"], [2, "conviction", "p. 38", "Secondary meaning: firm, heartfelt belief and certainty in what you say.", "firm belief / certainty", "SSAT secondary-meaning trap: in speaking, NOT a courtroom guilty verdict!"], [2, "sincerity", "p. 38", "Honesty and genuineness free from pretending or faking.", "genuineness / candor", "Sincere speakers mean every word they say!"], [2, "animatedly", "p. 38", "In a lively, energetic, expressive way.", "lively / energetically", "Latin 'anima' = life/spirit (like animation bringing drawings to life)!"], [2, "gauge", "p. 38", "As a verb: to estimate, measure, or read accurately (such as audience interest).", "assess / measure", "Turn a car's 'fuel gauge' into a verb—reading the room's energy!"], [2, "blueprint", "p. 39", "As a verb: to lay out a clear preview or structural roadmap up front.", "map out / outline", "Like an architect's blueprint showing the whole house before building!"], [2, "supplementary", "p. 40", "Added as extra support to complete or reinforce the main content.", "additional / auxiliary", "Same root as 'supplement'—main points first, supplementary extras second!"], [2, "decipher", "p. 41", "To decode, figure out, or puzzle through something unclear.", "decode / unravel", "De- + cipher (secret code)—bad grammar forces busy readers to crack a cipher!"], [2, "restraint", "p. 41", "Careful self-control and holding back from overdoing something.", "moderation / discipline", "Using numbers 'with restraint' = picking just a few strong stats instead of flooding prose!"], [2, "allay", "p. 41", "To calm, soothe, ease, or put fears and worries to rest.", "soothe / relieve", "Elite SSAT verb! Memorize the pair 'allay fears'—don't confuse with 'alley'!"], [2, "objective", "p. 41", "As an adjective: fair, detached, and not clouded by personal attachment.", "unbiased / impartial", "Waiting before editing helps you look at your own draft with objective eyes!"], [2, "vigorous", "p. 42", "Strong, energetic, active, and full of punch.", "energetic / forceful", "Active verbs make writing vigorous; passive voice makes it sluggish!"], [2, "taper", "p. 42", "To gradually narrow down or lessen from largest/most important to smallest.", "narrow / diminish", "Like a news story's inverted pyramid tapering from headline down to minor details!"], [2, "cliché", "p. 43", "An overused, tired phrase that has lost its freshness and originality.", "platitude / worn-out phrase", "'Think outside the box' and 'at the end of the day' are classic clichés!"], [2, "superficial", "p. 43", "Shallow, surface-level, lacking depth or genuine thought.", "shallow / surface-level", "Latin 'super' (above/on top) + 'facies' (surface)—NOT 'super awesome'!"], [2, "suspect", "p. 43", "Secondary meaning (adjective): questionable, doubtful, or untrustworthy.", "questionable / dubious", "Pronounced SUS-pect as an adjective ('suspect logic')—typos make thinking suspect!"], [2, "deviate", "pp. 44–45", "To stray, turn aside, or depart from an expected guideline or path.", "diverge / depart", "Latin 'de-' (off) + 'via' (road) = turning off the expected road!"], [2, "immediacy", "pp. 45, 51", "A vivid sense of direct, right-now closeness and urgency.", "directness / urgency", "Present tense adds immediacy—making readers feel right inside the moment!"], [2, "subordinate", "p. 46", "A person lower in rank who reports to a supervisor in an organization.", "junior colleague / report", "Latin 'sub-' (under, like submarine) + 'ordin' (rank/order)!"], [2, "commendation", "p. 46", "Formal official praise or recognition for admirable work.", "praise / accolade", "Commend = formally praise—worthy of a crisp signed letter!"], [2, "brevity", "pp. 46–47", "Shortness and crisp conciseness in speech or writing.", "conciseness / terseness", "Same root as 'brief'—desirable, unless you overdo it into being curt!"], [2, "curt", "p. 46", "So abruptly short that it sounds snappy, blunt, or rude.", "abrupt / brusque", "Classic SSAT tone word! Latin 'curtus' = cut short—the rude extreme of brevity!"], [2, "hostile", "p. 47", "Unfriendly, aggressive, or showing open anger and opposition.", "antagonistic / aggressive", "Cool down overnight before ever sending a hostile reply!"], [2, "discern", "p. 49", "To detect, recognize, or perceive subtle clues clearly.", "perceive / detect", "Elite SSAT verb! Don't confuse 'discern' (spot/read) with 'discard' (throw away)!"], [2, "sparing", "p. 49", "Economical, restrained, and careful not to overuse something.", "frugal / restrained", "Be sparing with emails (not 'sparring' in boxing!)—send less, get less!"], [2, "facilitate", "p. 50", "To make a process easier, smoother, or more effective.", "enable / ease", "Latin 'facilis' = easy—intranets facilitate smooth two-way teamwork!"], [2, "etiquette", "p. 51", "The accepted code of polite, respectful manners for a setting.", "protocol / manners", "Respecting 'Busy' status on Slack/Teams is sharp modern etiquette!"], [2, "comprehensive", "pp. 30, 52", "Thorough, complete, and covering all major aspects.", "exhaustive / thorough", "ComprehenSIVE = extenSIVE (complete); comprehenSIBLE = understandable!"], [2, "retrievable", "p. 52", "Organized so specific facts can be quickly found and pulled back out.", "accessible / findable", "Think of a Golden Retriever fetching—bold headings make facts retrievable!"], [2, "scope", "p. 53", "The range, breadth, or boundaries of what a report covers.", "range / extent", "Like a telescope's field of view—how much territory your report covers!"]];
+    function renderGuideVocab() {
+      var ch = document.getElementById("guideVocabCh").value;
+      var rows = VOCAB.filter(function(v) { return ch === "all" || String(v[0]) === ch; });
+      document.getElementById("vocabTableBody").innerHTML = rows.map(function(v) {
+        return "<tr><td><span class='badge'>Ch." + v[0] + "</span></td><td><strong>" + v[1] + "</strong></td><td>" + v[2] + "</td><td>" + v[3] + "</td><td><code>" + v[4] + "</code></td><td>" + v[5] + "</td></tr>";
+      }).join("");
+    }
+    document.getElementById("guideVocabCh").addEventListener("change", renderGuideVocab);
+    renderGuideVocab();
 
-    var KEYS = [
-      ["Quiz 1 — Defining Communication (pp. 9–11, 13 Qs)", ["Q1: B (p.9, F)","Q2: C (p.10, F)","Q3: B (p.10, T)","Q4: B (p.10, T)","Q5: A (p.10, F)","Q6: B (pp.10–11, T)","Q7: B (p.10, F)","Q8: C (pp.10–11, T)","Q9: D (p.11, F)","Q10: C (p.11, C)","Q11: E (p.11, T)","Q12: A (p.11, T)","Q13: E (pp.9,11, C)"]],
-      ["Quiz 2 — Overcoming Barriers (pp. 12–13, 12 Qs)", ["Q14: B (p.12, F)","Q15: C (p.12, T)","Q16: B (p.12, T)","Q17: E (pp.12–13, C)","Q18: E (p.13, T)","Q19: C (p.13, F)","Q20: A (p.13, T)","Q21: B (p.13, C)","Q22: D (p.13, T)","Q23: E (p.13, F)","Q24: E (pp.12–13, T)","Q25: D (pp.12–13, C)"]],
-      ["Quiz 3 — Communicating at Work (pp. 14–15, 11 Qs)", ["Q26: E (p.14, T)","Q27: D (p.14, F)","Q28: B (p.14, T)","Q29: C (p.14, T)","Q30: D (p.14, F)","Q31: B (p.14, C)","Q32: C (p.15, F)","Q33: B (p.15, F)","Q34: E (p.15, T)","Q35: C (p.15, T)","Q36: B (pp.14–15, C)"]],
-      ["Quiz 4 — Planning Your Approach & Knowing Your Audience (pp. 16–21, 22 Qs)", ["Q37: D (p.16, F)","Q38: E (p.16, T)","Q39: A (p.16, T)","Q40: A (p.17, T)","Q41: E (p.17, T)","Q42: C (p.17, T)","Q43: A (p.17, C)","Q44: A (p.17, T)","Q45: C (p.18, F)","Q46: D (p.18, C)","Q47: A (p.18, T)","Q48: D (p.19, T)","Q49: E (p.19, T)","Q50: D (p.19, T)","Q51: E (p.20, T)","Q52: A (p.20, C)","Q53: A (p.20, T)","Q54: E (pp.19,21, T)","Q55: E (p.21, F)","Q56: A (p.21, C)","Q57: B (p.21, T)","Q58: E (p.21, T)"]],
-      ["Quiz 5 — Matching the Message (pp. 22–23, 13 Qs)", ["Q59: A (p.22, F)","Q60: E (p.22, T)","Q61: A (pp.22–23, C)","Q62: C (p.22, T)","Q63: B (p.23, T)","Q64: C (p.22, T)","Q65: A (p.23, F)","Q66: C (p.23, T)","Q67: D (p.23, C)","Q68: D (p.23, T)","Q69: E (p.23, T)","Q70: C (p.23, C)","Q71: C (pp.22–23, T)"]],
-      ["Quiz 6 — Choosing Your Medium & Speaking/Writing (pp. 24–26, 14 Qs)", ["Q72: D (p.24, F)","Q73: B (p.24, T)","Q74: C (p.24, T)","Q75: D (p.24, T)","Q76: C (p.24, T)","Q77: D (p.24, F)","Q78: D (p.25, T)","Q79: B (p.25, C)","Q80: A (p.25, C)","Q81: A (p.25, C)","Q82: D (p.25, F)","Q83: A (p.26, T)","Q84: E (p.26, F)","Q85: B (p.26, F)"]],
-      ["Quiz 7 — Chapter Synthesis & SSAT Verbal Challenge (pp. 9–26, 15 Qs)", ["Q86: A (pp.10–25, C)","Q87: D (pp.11,25, C)","Q88: A (pp.13,17,19, T)","Q89: E (pp.14,24, T)","Q90: D (pp.20–21, C)","Q91: C (pp.10–26, T)","Q92: B (p.10, T)","Q93: C (p.11, T)","Q94: D (p.25, C)","Q95: A (p.26, T)","Q96: E (p.16, T)","Q97: D (p.10, T)","Q98: B (p.10, C)","Q99: C (pp.24–25, C)","Q100: B (p.23, C)"]]
-    ];
+    var KEYS = [["Ch. 01 — 1.1 Defining Communication (pp. 9–11) • 13 Qs", ["Q1: B (p. 9, F)", "Q2: C (p. 10, F)", "Q3: B (p. 10, T)", "Q4: B (p. 10, T)", "Q5: A (p. 10, F)", "Q6: B (pp. 10–11, T)", "Q7: B (p. 10, F)", "Q8: C (p. 10–11, T)", "Q9: D (p. 11, F)", "Q10: C (p. 11, C)", "Q11: E (p. 11, T)", "Q12: A (p. 11, T)", "Q13: E (p. 9 & p. 11, C)"]], ["Ch. 01 — 1.2 Overcoming Barriers (pp. 12–13) • 12 Qs", ["Q14: B (p. 12, F)", "Q15: C (p. 12, T)", "Q16: B (p. 12, T)", "Q17: E (p. 12–13, C)", "Q18: E (p. 13, T)", "Q19: C (p. 13, F)", "Q20: A (p. 13, T)", "Q21: B (p. 13, C)", "Q22: D (p. 13, T)", "Q23: E (p. 13, F)", "Q24: E (pp. 12–13, T)", "Q25: D (p. 12 & p. 13, C)"]], ["Ch. 01 — 1.3 Communicating at Work (pp. 14–15) • 11 Qs", ["Q26: E (p. 14, T)", "Q27: D (p. 14, F)", "Q28: B (p. 14, T)", "Q29: C (p. 14, T)", "Q30: D (p. 14, F)", "Q31: B (p. 14, C)", "Q32: C (p. 15, F)", "Q33: B (p. 15, F)", "Q34: E (p. 15, T)", "Q35: C (p. 15, T)", "Q36: B (pp. 14–15, C)"]], ["Ch. 01 — 1.4 Planning & Knowing Your Audience (pp. 16–21) • 22 Qs", ["Q37: D (p. 16, F)", "Q38: E (p. 16, T)", "Q39: A (p. 16, T)", "Q40: A (p. 17, T)", "Q41: E (p. 17, T)", "Q42: C (p. 17, T)", "Q43: A (p. 17, C)", "Q44: A (p. 17, T)", "Q45: C (p. 18, F)", "Q46: D (p. 18, C)", "Q47: A (p. 18, T)", "Q48: D (p. 19, T)", "Q49: E (p. 19, T)", "Q50: D (p. 19, T)", "Q51: E (p. 20, T)", "Q52: A (p. 20, C)", "Q53: A (p. 20, T)", "Q54: E (p. 19 & p. 21, T)", "Q55: E (p. 21, F)", "Q56: A (p. 21, C)", "Q57: B (p. 21, T)", "Q58: E (p. 21, T)"]], ["Ch. 01 — 1.5 Matching the Message (pp. 22–23) • 13 Qs", ["Q59: A (p. 22, F)", "Q60: E (p. 22, T)", "Q61: A (pp. 22–23, C)", "Q62: C (p. 22, T)", "Q63: B (p. 23, T)", "Q64: C (p. 22, T)", "Q65: A (p. 23, F)", "Q66: C (p. 23, T)", "Q67: D (p. 23, C)", "Q68: D (p. 23, T)", "Q69: E (p. 23, T)", "Q70: C (p. 23, C)", "Q71: C (pp. 22–23, T)"]], ["Ch. 01 — 1.6 Choosing Your Medium & Ch. 2 Intro (pp. 24–26) • 14 Qs", ["Q72: D (p. 24, F)", "Q73: B (p. 24, T)", "Q74: C (p. 24, T)", "Q75: D (p. 24, T)", "Q76: C (p. 24, T)", "Q77: D (p. 24, F)", "Q78: D (p. 25, T)", "Q79: B (p. 25, C)", "Q80: A (p. 25, C)", "Q81: A (p. 25, C)", "Q82: D (p. 25, F)", "Q83: A (p. 26, T)", "Q84: E (p. 26, F)", "Q85: B (p. 26, F)"]], ["Ch. 01 — 1.7 Ch. 01 Synthesis & SSAT Verbal (pp. 9–26) • 15 Qs", ["Q86: A (pp. 10–25, C)", "Q87: D (p. 11 & p. 25, C)", "Q88: A (p. 13, p. 17 & p. 19, T)", "Q89: E (p. 14 & p. 24, T)", "Q90: D (p. 20 & p. 21, C)", "Q91: C (pp. 10–26, T)", "Q92: B (p. 10, T)", "Q93: C (p. 11, T)", "Q94: D (p. 25, C)", "Q95: A (p. 26, T)", "Q96: E (p. 16, T)", "Q97: D (p. 10, T)", "Q98: B (p. 10, C)", "Q99: C (pp. 24–25, C)", "Q100: B (p. 23, C)"]], ["Ch. 02 — 2.1 Planning Your Speech (pp. 27–31) • 13 Qs", ["Q101: E (p. 27, F)", "Q102: A (p. 28, F)", "Q103: C (p. 28, T)", "Q104: D (p. 28, T)", "Q105: B (p. 28, T)", "Q106: B (p. 29, F)", "Q107: C (p. 29, T)", "Q108: B (p. 29, C)", "Q109: B (p. 30, F)", "Q110: D (pp. 30–31, T)", "Q111: D (p. 30, T)", "Q112: B (p. 31, T)", "Q113: B (pp. 30–31, C)"]], ["Ch. 02 — 2.2 Developing Visual Support (pp. 32–35) • 12 Qs", ["Q114: C (p. 32, F)", "Q115: E (p. 32, T)", "Q116: A (p. 33, T)", "Q117: D (p. 33, T)", "Q118: D (p. 34, F)", "Q119: B (p. 34, T)", "Q120: A (p. 34, F)", "Q121: E (p. 34, T)", "Q122: E (p. 35, F)", "Q123: A (p. 35, C)", "Q124: E (p. 35, T)", "Q125: D (pp. 34–35, C)"]], ["Ch. 02 — 2.3 Improving Your Confidence (pp. 36–37) • 9 Qs", ["Q126: C (p. 36, F)", "Q127: E (p. 36, C)", "Q128: A (p. 36, T)", "Q129: A (p. 36, T)", "Q130: E (p. 37, T)", "Q131: D (p. 37, F)", "Q132: D (p. 37, T)", "Q133: B (p. 37, T)", "Q134: C (pp. 36–37, T)"]], ["Ch. 02 — 2.4 Delivering Your Speech (pp. 38–39) • 10 Qs", ["Q135: E (p. 38, T)", "Q136: B (p. 38, T)", "Q137: E (p. 38, F)", "Q138: C (p. 38, T)", "Q139: B (p. 38, T)", "Q140: E (p. 39, T)", "Q141: E (p. 39, T)", "Q142: A (p. 39, F)", "Q143: D (p. 39, T)", "Q144: E (pp. 38–39, T)"]], ["Ch. 02 — 2.5 Becoming a Better Writer (pp. 40–45) • 18 Qs", ["Q145: E (p. 40, C)", "Q146: C (p. 40, F)", "Q147: A (p. 41, C)", "Q148: E (p. 41, T)", "Q149: C (p. 41, T)", "Q150: A (p. 41, T)", "Q151: B (p. 41, F)", "Q152: C (p. 42, T)", "Q153: D (p. 42, T)", "Q154: E (p. 42, T)", "Q155: A (p. 43, F)", "Q156: B (p. 43, F)", "Q157: C (p. 43, C)", "Q158: C (p. 43, T)", "Q159: E (p. 44, T)", "Q160: C (p. 44, T)", "Q161: B (p. 45, F)", "Q162: A (pp. 44–45, C)"]], ["Ch. 02 — 2.6 Writing a Business Letter (pp. 46–47) • 9 Qs", ["Q163: A (p. 46, F)", "Q164: B (p. 46, T)", "Q165: E (p. 46, C)", "Q166: D (p. 46, F)", "Q167: C (p. 47, F)", "Q168: A (p. 47, T)", "Q169: C (p. 47, T)", "Q170: C (p. 47, T)", "Q171: A (pp. 46–47, C)"]], ["Ch. 02 — 2.7 Email & Instant Messaging (pp. 48–51) • 12 Qs", ["Q172: D (p. 48, F)", "Q173: B (p. 48, T)", "Q174: D (p. 49, C)", "Q175: A (p. 49, C)", "Q176: B (p. 49, T)", "Q177: C (p. 49, T)", "Q178: B (pp. 48–49, F)", "Q179: C (p. 50, F)", "Q180: C (p. 50, T)", "Q181: A (pp. 50–51, T)", "Q182: D (p. 51, T)", "Q183: A (p. 51, F)"]], ["Ch. 02 — 2.8 Writing Reports (pp. 52–53) • 9 Qs", ["Q184: C (p. 52, T)", "Q185: E (p. 52, F)", "Q186: D (p. 52, T)", "Q187: C (p. 52, F)", "Q188: D (pp. 52–53, C)", "Q189: D (p. 53, T)", "Q190: B (p. 53, T)", "Q191: E (p. 53, T)", "Q192: B (pp. 52–53, T)"]], ["Ch. 02 — 2.9 Ch. 02 Synthesis & SSAT Verbal (pp. 27–53) • 8 Qs", ["Q193: A (pp. 28–53, C)", "Q194: D (pp. 35, 41, 46, 48, C)", "Q195: A (p. 41, C)", "Q196: B (p. 49, C)", "Q197: D (p. 46, T)", "Q198: D (pp. 35, 43, T)", "Q199: E (p. 53, T)", "Q200: A (pp. 34, 52–53, C)"]]];
     document.getElementById("answerKeyBox").innerHTML = KEYS.map(function(g) {
       return "<h3>" + g[0] + "</h3><div class='key-grid'>" + g[1].map(function(p) { return "<span class='key-pill'>" + p + "</span>"; }).join("") + "</div>";
     }).join("");
