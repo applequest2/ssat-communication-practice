@@ -279,7 +279,7 @@ module.exports = async function handler(req, res) {
     if (!supplied || supplied !== requiredPasscode) {
       return res.status(401).json({
         error: "PASSCODE_REQUIRED",
-        message: "Please enter the family Coach Passcode in Quiz Options."
+        message: "Please enter your family PIN once to unlock AI Coach."
       });
     }
   }
