@@ -2,11 +2,11 @@
 
 Interactive Middle Level SSAT reading comprehension, verbal reasoning, and visual communication-skills practice lab covering **Chapter 01: *Understanding Communication Skills* (pp. 9–26)** and **Chapter 02: *Speaking and Writing* (pp. 27–53)**.
 
-- **Instant Offline Download (works immediately on any laptop without login or internet):** [Download ZIP](https://github.com/applequest2/ssat-communication-practice/archive/refs/heads/main.zip) → unzip → double-click `index.html` (and `study-guide.html`).
-- **Live Practice Lab URL (when hosted):** https://applequest2.github.io/ssat-communication-practice/
-- **Visual Printable Study Guide:** `study-guide.html`
+- **Live Practice Lab:** https://ssat-communication-practice.vercel.app/
+- **Visual Printable Study Guide:** https://ssat-communication-practice.vercel.app/study-guide.html
+- **Instant Offline Download:** [Download ZIP](https://github.com/applequest2/ssat-communication-practice/archive/refs/heads/main.zip) → unzip → open `index.html`.
 
-## What's Inside (v3.0 — Visual & Multi-Step Communication Mastery)
+## What's Inside (v4.0 — Calm Parchment UI + Visual & Multi-Step Mastery)
 - **200 authentic 5-choice (A–E) SSAT questions** organized by **Chapter & Subchapter** (7 subchapters in Ch. 01 + 9 subchapters in Ch. 02), independently balanced at exact 20 each of A–E per chapter.
 - **247 interactive follow-up steps across 200 questions** (including **47 multi-step Mastery Ladders** with non-blocking Step 1 → Step 2 pills across **both** Chapter 01 and Chapter 02!):
   - **🎨 18 Theme-Aware Visual Communication Diagrams** embedded directly inside **78 follow-up steps**, every **Visual Concept Guide** card, and the printable **Visual Study Guide** (*Communication Loop, 4 Levels, 6 Principles, Bias Glasses, Maslow's Pyramid, Ego Involvement Window, 5 Audience Roles, Golden vs. Platinum Rule, 80:20 Rule, 8 Steps of a Speech, 3-Second Slide Makeover, Chart Picker, Confidence Curve, Two Pillars of Delivery, Mystery vs. News Story, Active vs. Passive Surgery, Written Channel Matrix, and Formal Report Anatomy*).
